@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Switch fixture</title>
+<style>
+  html { color: white; font-family: system-ui; }
+  html[data-window="W1"] { background: #df2736; }
+  html[data-window="W2"] { background: #2656de; }
+  html[data-window="W3"] { background: #a46c12; }
+</style>
+<h1></h1>
+<script>
+  // The runner supplies only synthetic labels and a random per-run marker.
+  const settings = new URLSearchParams(location.search);
+  const label = settings.get("tab");
+  const marker = settings.get("marker");
+  if (/^[ABCDEF]$/.test(label) && /^[0-9a-f]{32}$/.test(marker)) {
+    document.documentElement.dataset.window = settings.get("window");
+    document.title = "Switch Fixture Tab " + label;
+    document.querySelector("h1").textContent = document.title;
+    const report = (event) => {
+      console.error(["SwitchFixture", marker, label, event,
+                     document.visibilityState, Number(document.hasFocus())].join("|"));
+    };
+    document.addEventListener("visibilitychange", () => report("visibility"));
+    window.addEventListener("focus", () => report("focus"));
+    window.addEventListener("blur", () => report("blur"));
+    report("load");
+  }
+</script>

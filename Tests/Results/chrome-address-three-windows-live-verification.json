@@ -1,0 +1,325 @@
+{
+  "verified_at": "2026-12-06T01:36:12.608+00:00",
+  "cdhash": "e36006735423eb20641f6658111ca48e0c457ae5",
+  "mode": "chromeAddressThreeWindows",
+  "shortcut": "Option + Tab",
+  "eligible_windows": 3,
+  "shortcut_callbacks": 8,
+  "generated_tab_presses": 8,
+  "committed_targets": 3,
+  "sequence": [
+    "W3",
+    "W1",
+    "W3",
+    "W2"
+  ],
+  "held_checks": [
+    {
+      "focus": "W3",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W3",
+      "highlight": 2,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W3",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W3",
+      "highlight": 2,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W3",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W2",
+      "highlight": 0,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W3",
+      "pickerTiles": 3
+    }
+  ],
+  "escape_cancelled": true,
+  "independent_observation": "fixture document focus and per-window page visibility",
+  "fixture_windows": {
+    "W1": [
+      "A",
+      "B"
+    ],
+    "W2": [
+      "C",
+      "D"
+    ],
+    "W3": [
+      "E",
+      "F"
+    ]
+  },
+  "selected_tabs": {
+    "W1": "A",
+    "W2": "C",
+    "W3": "E"
+  },
+  "chrome_version": "158.0.8127.108",
+  "focus_observations": [
+    {
+      "window": "W3",
+      "chrome_event": 12,
+      "tab": "E"
+    },
+    {
+      "window": "W1",
+      "chrome_event": 14,
+      "tab": "A"
+    },
+    {
+      "window": "W3",
+      "chrome_event": 15,
+      "tab": null
+    },
+    {
+      "window": "W2",
+      "chrome_event": 16,
+      "tab": "C"
+    },
+    {
+      "window": "W2",
+      "chrome_event": 16,
+      "tab": "C"
+    }
+  ],
+  "result": "passed",
+  "address_bar_focused": true,
+  "stack_checks": [
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "baseline"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "addressBarFocused"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W3",
+        "W2"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W3",
+        "W2"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled1s"
+    }
+  ],
+  "address_bar_regression": {
+    "before": {
+      "chrome_ax_window_count": 4,
+      "picker_window_count": 4,
+      "window_subroles": [
+        "AXUnknown",
+        "AXStandardWindow",
+        "AXStandardWindow",
+        "AXStandardWindow"
+      ],
+      "outcome": "failed"
+    },
+    "after": {
+      "chrome_ax_window_count": 4,
+      "picker_window_count": 3,
+      "window_subroles": [
+        "AXUnknown",
+        "AXStandardWindow",
+        "AXStandardWindow",
+        "AXStandardWindow",
+        "AXUnknown"
+      ],
+      "outcome": "passed"
+    }
+  }
+}

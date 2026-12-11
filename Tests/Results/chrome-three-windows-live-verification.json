@@ -1,0 +1,288 @@
+{
+  "verified_at": "2026-12-06T01:20:15.261+00:00",
+  "cdhash": "d72263bf75172c6d4615ceb26ad87f8a7167b2d0",
+  "mode": "chromeThreeWindows",
+  "shortcut": "Option + Tab",
+  "eligible_windows": 3,
+  "shortcut_callbacks": 8,
+  "generated_tab_presses": 8,
+  "committed_targets": 3,
+  "sequence": [
+    "W3",
+    "W1",
+    "W3",
+    "W2"
+  ],
+  "held_checks": [
+    {
+      "focus": "W3",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W3",
+      "highlight": 2,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W3",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W3",
+      "highlight": 2,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W3",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W2",
+      "highlight": 0,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W3",
+      "pickerTiles": 3
+    }
+  ],
+  "escape_cancelled": true,
+  "independent_observation": "fixture document focus and per-window page visibility",
+  "fixture_windows": {
+    "W1": [
+      "A",
+      "B"
+    ],
+    "W2": [
+      "C",
+      "D"
+    ],
+    "W3": [
+      "E",
+      "F"
+    ]
+  },
+  "selected_tabs": {
+    "W1": "A",
+    "W2": "C",
+    "W3": "E"
+  },
+  "chrome_version": "158.0.8127.108",
+  "focus_observations": [
+    {
+      "window": "W3",
+      "chrome_event": 12,
+      "tab": "E"
+    },
+    {
+      "window": "W1",
+      "chrome_event": 14,
+      "tab": "A"
+    },
+    {
+      "window": "W3",
+      "chrome_event": 16,
+      "tab": "E"
+    },
+    {
+      "window": "W2",
+      "chrome_event": 18,
+      "tab": "C"
+    },
+    {
+      "window": "W2",
+      "chrome_event": 18,
+      "tab": "C"
+    }
+  ],
+  "result": "passed",
+  "stack_checks": [
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "baseline"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W3",
+        "W2"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W3",
+        "W2"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W3",
+      "matched": true,
+      "order": [
+        "W3",
+        "W1",
+        "W2"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 83,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W3",
+        "W1"
+      ],
+      "phase": "settled1s"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "result": "passed",
+  "tested_at": "2026-12-06T01:55:55.694564+00:00",
+  "tested_bundle": "Switch integration build (before test-driver separation)",
+  "tested_cdhash": "3663fb8082ab3bfe4384db840d88ac41d35e7a28",
+  "first_shortcut_prior_discoveries": 0,
+  "chrome_automation_granted": true,
+  "shortcut": "Option + Tab",
+  "fixture": "Two disposable Chrome windows in separate native full-screen Spaces",
+  "window_sequence": [
+    "W2",
+    "W1",
+    "W2"
+  ],
+  "focused_tabs": {
+    "W1": "A",
+    "W2": "C"
+  },
+  "held_checks": [
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedChromeScriptID": 952841577,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 2
+    },
+    {
+      "focus": "W1",
+      "highlight": 1,
+      "highlightedChromeScriptID": 952841580,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 2
+    }
+  ],
+  "window_receipts": {
+    "beforeFirstShortcut": {
+      "expected": "W2",
+      "focusedWindowFullscreen": true,
+      "frontmostIsFixture": true,
+      "matched": true,
+      "pageWindow": "W2",
+      "tabReceipt": {
+        "focusedTab": "C",
+        "selected": {
+          "W1": "A",
+          "W2": "C"
+        },
+        "sequence": 66,
+        "window": "W2"
+      },
+      "visibleEnrolledWindows": [
+        "W2"
+      ],
+      "visibleWindowNumbers": [
+        361704
+      ]
+    },
+    "firstRelease": {
+      "expected": "W1",
+      "focusedWindowFullscreen": true,
+      "frontmostIsFixture": true,
+      "matched": true,
+      "pageWindow": "W1",
+      "tabReceipt": {
+        "focusedTab": "A",
+        "selected": {
+          "W1": "A",
+          "W2": "C"
+        },
+        "sequence": 70,
+        "window": "W1"
+      },
+      "visibleEnrolledWindows": [
+        "W1"
+      ],
+      "visibleWindowNumbers": [
+        361697
+      ]
+    },
+    "returnRelease": {
+      "expected": "W2",
+      "focusedWindowFullscreen": true,
+      "frontmostIsFixture": true,
+      "matched": true,
+      "pageWindow": "W2",
+      "tabReceipt": {
+        "focusedTab": "C",
+        "selected": {
+          "W1": "A",
+          "W2": "C"
+        },
+        "sequence": 74,
+        "window": "W2"
+      },
+      "visibleEnrolledWindows": [
+        "W2"
+      ],
+      "visibleWindowNumbers": [
+        361704
+      ]
+    }
+  }
+}

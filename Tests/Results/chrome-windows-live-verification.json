@@ -1,0 +1,57 @@
+{
+  "verified_at": "2026-12-06T00:58:04.086+00:00",
+  "cdhash": "c3b7112a50bdd29374115951a15d7460f7aa1598",
+  "mode": "chromeWindows",
+  "shortcut": "Option + Tab",
+  "eligible_windows": 2,
+  "shortcut_callbacks": 2,
+  "generated_tab_presses": 2,
+  "committed_targets": 2,
+  "sequence": [
+    "W2",
+    "W1",
+    "W2"
+  ],
+  "held_checks": [
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "pickerTiles": 2
+    }
+  ],
+  "escape_cancelled": false,
+  "independent_observation": "fixture document focus and per-window page visibility",
+  "fixture_windows": {
+    "W1": [
+      "A",
+      "B"
+    ],
+    "W2": [
+      "C",
+      "D"
+    ]
+  },
+  "selected_tabs": {
+    "W1": "A",
+    "W2": "C"
+  },
+  "chrome_version": "158.0.8127.108",
+  "focus_observations": [
+    {
+      "window": "W2",
+      "chrome_event": 5,
+      "tab": "C"
+    },
+    {
+      "window": "W1",
+      "chrome_event": 7,
+      "tab": "A"
+    },
+    {
+      "window": "W2",
+      "chrome_event": 9,
+      "tab": "C"
+    }
+  ],
+  "result": "passed"
+}

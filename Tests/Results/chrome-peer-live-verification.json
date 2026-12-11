@@ -1,0 +1,265 @@
+{
+  "verified_at": "2026-12-06T01:36:45.873+00:00",
+  "cdhash": "e36006735423eb20641f6658111ca48e0c457ae5",
+  "mode": "chromePeer",
+  "shortcut": "Option + Tab",
+  "eligible_windows": 3,
+  "shortcut_callbacks": 7,
+  "generated_tab_presses": 7,
+  "committed_targets": 3,
+  "sequence": [
+    "B1",
+    "W2",
+    "B1",
+    "W1"
+  ],
+  "held_checks": [
+    {
+      "focus": "B1",
+      "highlight": 1,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "B1",
+      "highlight": 1,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "B1",
+      "highlight": 2,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W1",
+      "highlight": 1,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W1",
+      "highlight": 0,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "W1",
+      "highlight": 1,
+      "pickerTiles": 3
+    }
+  ],
+  "escape_cancelled": true,
+  "independent_observation": "native fixture key window, Chrome page focus and visibility",
+  "fixture_windows": {
+    "W1": [
+      "A",
+      "B"
+    ],
+    "W2": [
+      "C",
+      "D"
+    ],
+    "native": [
+      "B1"
+    ]
+  },
+  "selected_tabs": {
+    "W1": "A",
+    "W2": "C"
+  },
+  "chrome_version": "158.0.8127.108",
+  "focus_observations": [
+    {
+      "window": "B1",
+      "chrome_event": 7,
+      "native_event": 1,
+      "native_event_utc": "2026-12-06T01:36:39.889+00:00"
+    },
+    {
+      "window": "W2",
+      "chrome_event": 8,
+      "tab": "C"
+    },
+    {
+      "window": "B1",
+      "chrome_event": 9,
+      "native_event": 4,
+      "native_event_utc": "2026-12-06T01:36:41.666+00:00"
+    },
+    {
+      "window": "W1",
+      "chrome_event": 11,
+      "tab": "A"
+    },
+    {
+      "window": "W1",
+      "chrome_event": 12,
+      "tab": "A"
+    }
+  ],
+  "result": "passed",
+  "stack_checks": [
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "B1",
+      "matched": true,
+      "order": [
+        "B1",
+        "W2",
+        "W1"
+      ],
+      "phase": "baseline"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "B1",
+      "matched": true,
+      "order": [
+        "B1",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W1",
+        "B1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W2",
+      "matched": true,
+      "order": [
+        "W2",
+        "W1",
+        "B1"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "B1",
+      "matched": true,
+      "order": [
+        "B1",
+        "W2",
+        "W1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "B1",
+      "matched": true,
+      "order": [
+        "B1",
+        "W2",
+        "W1"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "B1",
+      "matched": true,
+      "order": [
+        "B1",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "B1",
+      "matched": true,
+      "order": [
+        "B1",
+        "W2",
+        "W1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "settled1s"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "held"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "settled250ms"
+    },
+    {
+      "chromeOverlapPercent": 100,
+      "expected": "W1",
+      "matched": true,
+      "order": [
+        "W1",
+        "W2",
+        "B1"
+      ],
+      "phase": "settled1s"
+    }
+  ]
+}

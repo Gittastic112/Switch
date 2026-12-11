@@ -1,0 +1,73 @@
+{
+  "verified_at": "2026-12-06T00:59:31.766+00:00",
+  "cdhash": "c3b7112a50bdd29374115951a15d7460f7aa1598",
+  "mode": "windows",
+  "shortcut": "Option + Tab",
+  "eligible_windows": 3,
+  "shortcut_callbacks": 7,
+  "generated_tab_presses": 7,
+  "committed_targets": 3,
+  "sequence": [
+    "B1",
+    "A2",
+    "B1",
+    "A1"
+  ],
+  "held_checks": [
+    {
+      "focus": "B1",
+      "highlight": 1,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "B1",
+      "highlight": 2,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "A1",
+      "highlight": 1,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "A1",
+      "highlight": 0,
+      "pickerTiles": 3
+    },
+    {
+      "focus": "A1",
+      "highlight": 1,
+      "pickerTiles": 3
+    }
+  ],
+  "escape_cancelled": true,
+  "independent_observation": "fixture key window",
+  "fixture_windows": {
+    "A": [
+      "A1",
+      "A2"
+    ],
+    "B": [
+      "B1"
+    ]
+  },
+  "journal_events": [
+    {
+      "window": "B1",
+      "utc": "2026-12-06T00:59:28.975+00:00"
+    },
+    {
+      "window": "A2",
+      "utc": "2026-12-06T00:59:29.641+00:00"
+    },
+    {
+      "window": "B1",
+      "utc": "2026-12-06T00:59:30.012+00:00"
+    },
+    {
+      "window": "A1",
+      "utc": "2026-12-06T00:59:30.639+00:00"
+    }
+  ],
+  "result": "passed"
+}

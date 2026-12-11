@@ -1,0 +1,526 @@
+{
+  "result": "passed",
+  "cdhash": "e36006735423eb20641f6658111ca48e0c457ae5",
+  "tested_at": "2026-12-06T01:35:43.782188+00:00",
+  "shortcut": "Option + Tab",
+  "sequence": [
+    "W2",
+    "W1",
+    "W2",
+    "W1",
+    "W2",
+    "W1",
+    "W2"
+  ],
+  "attempts": [
+    {
+      "outcome": "accepted",
+      "windows": 2
+    },
+    {
+      "outcome": "accepted",
+      "windows": 2
+    },
+    {
+      "outcome": "accepted",
+      "windows": 2
+    },
+    {
+      "outcome": "accepted",
+      "windows": 2
+    },
+    {
+      "outcome": "accepted",
+      "windows": 2
+    }
+  ],
+  "held_checks": [
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 2
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 2
+    },
+    {
+      "focus": "W1",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 2
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 2
+    },
+    {
+      "focus": "W2",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W1",
+      "pickerTiles": 2
+    },
+    {
+      "focus": "W1",
+      "highlight": 1,
+      "highlightedFixtureWindow": "W2",
+      "pickerTiles": 2
+    }
+  ],
+  "selected_tabs": {
+    "W1": "A",
+    "W2": "C"
+  },
+  "cold_discovery": [
+    {
+      "fullscreen_windows": [
+        "W2"
+      ],
+      "front_window": "W2",
+      "visible_to_fresh_scan": [
+        "W2"
+      ]
+    },
+    {
+      "fullscreen_windows": [
+        "W1",
+        "W2"
+      ],
+      "front_window": "W1",
+      "visible_to_fresh_scan": [
+        "W1"
+      ]
+    }
+  ],
+  "fullscreen_observations": [
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W2",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W2",
+      "nativeFullscreen": {
+        "W1": false,
+        "W2": false
+      },
+      "phase": "beforeFullscreen",
+      "rawAXCount": 2,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W1",
+        "W2"
+      ],
+      "visibleEnrolledLabels": [
+        "W2",
+        "W1"
+      ],
+      "visibleEnrolledNumbers": [
+        361370,
+        361363
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W2",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W2",
+      "nativeFullscreen": {
+        "W1": false,
+        "W2": true
+      },
+      "phase": "requestNativeFullscreen",
+      "rawAXCount": 2,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W1"
+      ],
+      "setFullScreenStatus": 0,
+      "visibleEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledNumbers": [
+        361363
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W2",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W2",
+      "nativeFullscreen": {
+        "W1": false,
+        "W2": true
+      },
+      "phase": "enteredNativeFullscreen",
+      "rawAXCount": 5,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledNumbers": [
+        361370
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W1",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W1",
+      "nativeFullscreen": {
+        "W1": false,
+        "W2": true
+      },
+      "phase": "fullscreenToOrdinary",
+      "rawAXCount": 1,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledNumbers": [
+        361363
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W1",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W1",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "requestNativeFullscreen",
+      "rawAXCount": 1,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [],
+      "setFullScreenStatus": 0,
+      "visibleEnrolledLabels": [],
+      "visibleEnrolledNumbers": []
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W1",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W1",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "enteredNativeFullscreen",
+      "rawAXCount": 5,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledNumbers": [
+        361363
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W2",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W2",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "betweenFullscreenSpaces",
+      "rawAXCount": 4,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledNumbers": [
+        361370
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W1",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W1",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "returnBetweenFullscreenSpaces",
+      "rawAXCount": 5,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledNumbers": [
+        361363
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W2",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W2",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "manualVisitAfterRestart",
+      "rawAXCount": 4,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledNumbers": [
+        361370
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W1",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W1",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "bootstrapReturn",
+      "rawAXCount": 4,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledLabels": [
+        "W1"
+      ],
+      "visibleEnrolledNumbers": [
+        361363
+      ]
+    },
+    {
+      "enrolledWindowNumbers": {
+        "W1": 361363,
+        "W2": 361370
+      },
+      "expected": "W2",
+      "fixtureFrontmost": true,
+      "focusedHandleAvailable": true,
+      "nativeFocusedWindow": "W2",
+      "nativeFullscreen": {
+        "W1": true,
+        "W2": true
+      },
+      "phase": "bootstrapForward",
+      "rawAXCount": 4,
+      "rawAXStatus": 0,
+      "rawEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledLabels": [
+        "W2"
+      ],
+      "visibleEnrolledNumbers": [
+        361370
+      ]
+    }
+  ],
+  "fullscreenBootstrap": {
+    "afterManualVisit": {
+      "commits": [
+        {
+          "outcome": "accepted",
+          "windows": 2
+        },
+        {
+          "outcome": "accepted",
+          "windows": 2
+        }
+      ],
+      "discoveries": 2,
+      "heldChecks": [
+        {
+          "focus": "W2",
+          "highlight": 1,
+          "highlightedFixtureWindow": "W1",
+          "pickerTiles": 2
+        },
+        {
+          "focus": "W1",
+          "highlight": 1,
+          "highlightedFixtureWindow": "W2",
+          "pickerTiles": 2
+        }
+      ],
+      "passed": true,
+      "sequence": [
+        "W2",
+        "W1",
+        "W2"
+      ]
+    },
+    "beforeReset": {
+      "commits": 3,
+      "discoveries": 4,
+      "heldChecks": 4,
+      "passed": true,
+      "sequence": [
+        "W2",
+        "W1",
+        "W2",
+        "W1"
+      ]
+    },
+    "coldCountAtStart": 1,
+    "discoveriesThroughManualVisit": 0,
+    "firstPostVisitDiscovery": {
+      "directCandidates": 1,
+      "elapsedMS": 13,
+      "eligibleOwners": 1,
+      "fixtures": {
+        "55338": {
+          "admitted": 2,
+          "elapsedMS": 2,
+          "eligible": true,
+          "firstListCount": 4,
+          "firstWindowsStatus": 0,
+          "inWorkspace": true,
+          "listCount": 4,
+          "policy": 0,
+          "regular": true,
+          "roleChecks": [
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "windows",
+              "subrole": "AXUnknown"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "windows",
+              "subrole": "AXUnknown"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "windows",
+              "subrole": "AXUnknown"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "windows",
+              "subrole": "AXStandardWindow"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "children",
+              "subrole": "AXUnknown"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "children",
+              "subrole": "AXUnknown"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "window",
+              "source": "children",
+              "subrole": "AXUnknown"
+            },
+            {
+              "batchCount": 2,
+              "batchStatus": 0,
+              "role": "other",
+              "source": "children"
+            }
+          ],
+          "terminated": false,
+          "windowsStatus": 0
+        }
+      },
+      "requestedPIDs": 1,
+      "timeoutStatus": 0,
+      "trusted": true,
+      "windowCount": 2,
+      "workspaceMatches": 1
+    },
+    "manualDestination": "W2",
+    "manualVisitAXStatus": {
+      "focusedWindow": 0,
+      "main": 0,
+      "raise": 0
+    },
+    "phase": "passed",
+    "start": "W1"
+  }
+}
